@@ -1,0 +1,1 @@
+"""Yatırım Terminali - Ana paket."""

@@ -1,0 +1,94 @@
+/* Yatırım Terminali - Textual CSS Tema Dosyası */
+
+Screen {
+    background: #0d1117;
+    color: #e6edf3;
+}
+
+/* Üst Başlık Çubuğu */
+#top-bar {
+    height: 3;
+    background: #161b22;
+    border-bottom: solid #30363d;
+    padding: 0 2;
+    layout: horizontal;
+    align-vertical: middle;
+}
+
+#app-title {
+    width: 1fr;
+    color: #58a6ff;
+    text-style: bold;
+}
+
+#clock-widget {
+    width: auto;
+    color: #7ee787;
+    text-style: bold;
+    padding: 0 1;
+    border: round #238636;
+    background: #0d1117;
+}
+
+/* Köşe Veri Akışı Uyarı Rozeti */
+#alert-bar {
+    height: auto;
+    width: 100%;
+    padding: 0 2;
+    background: #161b22;
+    border-bottom: solid #21262d;
+    layout: horizontal;
+    align-vertical: middle;
+}
+
+#stock-selector-label {
+    width: auto;
+    color: #8b949e;
+    padding-right: 1;
+}
+
+#stock-select {
+    width: 36;
+}
+
+#stream-alert {
+    width: 1fr;
+    content-align: right middle;
+    padding: 0 1;
+    text-style: bold;
+}
+
+#stream-alert.healthy {
+    color: #3fb950;
+}
+
+#stream-alert.warning {
+    background: #da3633;
+    color: #ffffff;
+    border: heavy #f85149;
+    padding: 0 2;
+}
+
+/* Sekme ve İçerik Alanları */
+TabbedContent {
+    height: 1fr;
+}
+
+TabPane {
+    padding: 1 2;
+}
+
+.section-card {
+    background: #161b22;
+    border: round #30363d;
+    padding: 1 2;
+    margin-bottom: 1;
+}
+
+.charts-section {
+    background: #0f1722;
+    border: heavy #1f6feb;
+    padding: 1 2;
+    margin-top: 1;
+    margin-bottom: 1;
+}
